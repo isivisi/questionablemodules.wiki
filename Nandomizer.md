@@ -1,7 +1,5 @@
 # Nandomizer
 
-## Inputs
-
 ### Inputs 1-8
 There are 8 inputs that take in any monophonic value. These will be randomly selected once you send voltage to the gate input.
 
@@ -17,8 +15,6 @@ When the gate is triggered and switches input sources this controls how much the
 This input tells nandomizer to switch inputs.
 
 <img src="https://i.imgur.com/Nm92BqH.png" width="75">
-
-## Outputs
 
 ### Output 1
 Outputs the randomly selected input values defined above
