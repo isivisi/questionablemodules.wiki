@@ -1,4 +1,5 @@
 # Discombobulator
+Randomly switches inputs and outputs on command.
 
 ### Inputs 1-8
 These inputs allow for any monophonic input, by default their corresponding output is the one mirrored on the other side of the device. When the gate is activated they swap to another output. (they only swap to another output that also has a corresponding input)
