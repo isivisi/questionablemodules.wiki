@@ -5,7 +5,7 @@ Binary tree based sequencer.
 TODO :)
 
 ### Clock
-Sends the clock trigger that moves the sequence forward.
+Clock trigger that moves the sequence forward.
 
 <img src="https://github.com/isivisi/questionablemodules/blob/master/images/treequencerDocs/treequencerClock.jpg?raw=true" width="150">
 
