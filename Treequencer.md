@@ -2,7 +2,7 @@
 Binary tree based sequencer.
 
 ### Editing Nodes
-TODO :)
+You can zoom into the screen using your scroll wheel. Left clicking a node will open a context menu where you can set the node value, chance, and add children.
 
 ### Clock
 Clock trigger that moves the sequence forward.
