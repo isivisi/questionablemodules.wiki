@@ -27,7 +27,7 @@ Triggers when the end of a sequence has been reached.
 ### VOct Out
 Sends out the current node value divided by 12 to be used as octave control. Node values higher than 8 will still output here.
 
-<img src="https://github.com/isivisi/questionablemodules/blob/master/images/treequencerDocs/VoctOut.jpg?raw=true" width="150">
+<img src="https://github.com/isivisi/questionablemodules/blob/master/images/treequencerDocs/treequencerVoctOut.jpg?raw=true" width="150">
 
 ### Chance Mod
 Globally offsets all node chance values. Can be controlled with voltage.
