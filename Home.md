@@ -5,5 +5,6 @@ Questionable Modules is a collection of all the random vcv ideas I have. You can
 - [Nandomizer](Nandomizer)
 - [Discombobulator](Discombobulator)
 - [Treequencer](Treequencer)
+- [SLURP](SLURP)
 
 
