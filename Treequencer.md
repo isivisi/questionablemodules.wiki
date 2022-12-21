@@ -10,7 +10,7 @@ Clock trigger that moves the sequence forward.
 <img src="https://github.com/isivisi/questionablemodules/blob/master/images/treequencerDocs/treequencerClock.jpg?raw=true" width="150">
 
 ### Gate
-If in sequence trigger mode this changes the current sequence. If not it acts the same as the clock.
+If in [sequence trigger mode](https://github.com/isivisi/questionablemodules/wiki/Treequencer#trigger-mode) this changes the current sequence. If not it acts the same as the clock.
 
 <img src="https://github.com/isivisi/questionablemodules/blob/master/images/treequencerDocs/treequencerGate.jpg?raw=true" width="150">
 
