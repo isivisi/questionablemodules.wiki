@@ -1,3 +1,30 @@
 # SLURP Oscillator
 
-<img src="https://i.imgur.com/WkKIJDF.jpg" width="125">
+SlURP has 3 oscillators that influence the rotational axis (X, Y, Z) of a quaternion. The axis are projected into a waveform.
+
+<img src="https://i.imgur.com/WkKIJDF.jpg" width="400">
+
+### VOct
+Each axis has a voct input that oscillates the axis by the note values frequency.
+
+### Influence
+Each axis influence towards the end waveform result can me manipulated.
+
+### +Rotation
+In addition to oscillations with an LFO, each axis can be spun continuously.
+
+### VOct Octave
+The VOct octave offset can be changed per axis
+
+### LFO Influence
+How much the axis lfo modifies its rotation
+
+### Clock
+To set the clock
+
+### Output
+The resulting waveform
+
+
+
+
