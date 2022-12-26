@@ -1,6 +1,6 @@
 # SLURP Oscillator
 
-SlURP has 3 oscillators that influence the rotational axis (X, Y, Z) of a quaternion. The axis are projected into a waveform.
+SLURP has 3 oscillators that influence the rotational axis (X, Y, Z) of a quaternion. The axis are projected into a waveform.
 
 <img src="https://i.imgur.com/WkKIJDF.jpg" width="400">
 
