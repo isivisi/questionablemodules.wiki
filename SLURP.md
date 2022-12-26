@@ -8,7 +8,7 @@ SLURP has 3 oscillators that influence the rotational axis (X, Y, Z) of a quater
 Each axis has a voct input that oscillates the axis by the note values frequency.
 
 ### Influence
-Each axis influence towards the end waveform result can me manipulated.
+Each axes influence towards the end waveform result.
 
 ### +Rotation
 In addition to oscillations with an LFO, each axis can be spun continuously.
