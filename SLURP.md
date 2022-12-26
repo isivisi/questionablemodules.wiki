@@ -17,7 +17,7 @@ In addition to oscillations with an LFO, each axis can be spun continuously.
 The VOct octave offset can be changed per axis
 
 ### LFO Influence
-How much the axis lfo modifies its rotation
+How much the axis lfo modifies the rotation of the quaternion
 
 ### Clock
 To set the clock
