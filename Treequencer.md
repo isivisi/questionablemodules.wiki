@@ -1,6 +1,8 @@
 # Treequencer
 Binary tree based sequencer.
 
+https://isivisi.github.io/questionablemodules/treequencer
+
 ### Editing Nodes
 You can zoom into the screen using your scroll wheel. Right/Left click drag to move around the view, Left clicking a node will open a context menu where you can set the node value, chance, and add children.
 
