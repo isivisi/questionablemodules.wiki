@@ -2,8 +2,8 @@
 Questionable Modules is a collection of all the random vcv ideas I have. You can find documentation for how how use them below :)
 
 ## Docs  
-- [Nandomizer](Nandomizer)
-- [Discombobulator](Discombobulator)
+- [Nandomizer](https://isivisi.github.io/questionablemodules/nandomizer)
+- [Discombobulator](https://isivisi.github.io/questionablemodules/discombobulator)
 - [Treequencer](https://isivisi.github.io/questionablemodules/treequencer)
 - [SLURP](https://isivisi.github.io/questionablemodules/slurp)
 
