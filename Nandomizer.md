@@ -1,6 +1,8 @@
 # Nandomizer
 Randomly switches inputs on command.
 
+# Docs for this pages has changed! Please go to https://isivisi.github.io/questionablemodules/nandomizer for up to date information.
+
 ### Inputs 1-8
 There are 8 inputs that take in any monophonic value. These will be randomly selected once you send voltage to the gate input.
 
