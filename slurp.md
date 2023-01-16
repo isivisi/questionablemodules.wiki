@@ -1,6 +1,6 @@
 # SLURP Oscillator
 
-# Docs for this pages has changed! Please go to https://isivisi.github.io/questionablemodules/slurp for up to date information.
+# Docs for this module have changed! Please go to https://isivisi.github.io/questionablemodules/slurp for up to date information.
 
 SLURP has 3 oscillators that influence the rotational axis (X, Y, Z) of a [quaternion](https://eater.net/quaternions/video/intro). The axes are projected into a waveform.
 
