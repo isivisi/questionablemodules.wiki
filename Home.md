@@ -6,5 +6,7 @@ Questionable Modules is a collection of all the random vcv ideas I have. You can
 - [Discombobulator](https://isivisi.github.io/questionablemodules/discombobulator)
 - [Treequencer](https://isivisi.github.io/questionablemodules/treequencer)
 - [SLURP](https://isivisi.github.io/questionablemodules/slurp)
+- [Greenscreen](https://isivisi.github.io/questionablemodules/greenscreen)
+- [Night-bin](https://isivisi.github.io/questionablemodules/nightbin)
 
 
